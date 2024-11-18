@@ -1,2 +1,2 @@
-## Rule number 1:
+### Rule number 1:
 You have to learn Python!
